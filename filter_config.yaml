@@ -1,0 +1,25 @@
+# 需要排除的路径前缀（绝对路径，不区分大小写）
+# 所有以这些前缀开头的 DLL 都会被过滤掉
+exclude_prefixes:
+  # Windows 系统目录（包括 WinSxS, System32, SystemApps, ShellComponents 等）
+  - "C:\\Windows"
+
+  # Windows 应用商店应用目录
+  - "C:\\Program Files\\WindowsApps"
+  - "C:\\Program Files (x86)\\WindowsApps"
+
+  # 系统公共组件目录
+  - "C:\\Program Files\\Common Files\\Microsoft Shared"
+  - "C:\\Program Files (x86)\\Common Files\\Microsoft Shared"
+
+  # 其他系统自带组件
+  - "C:\\Program Files\\Windows Media Player"
+  - "C:\\Program Files (x86)\\Windows Media Player"
+  - "C:\\Program Files\\Internet Explorer"
+  - "C:\\Program Files (x86)\\Internet Explorer"
+  - "C:\\Program Files\\Windows NT"
+  - "C:\\Program Files (x86)\\Windows NT"
+  - "C:\\Program Files\\Microsoft.NET"
+  - "C:\\Program Files (x86)\\Microsoft.NET"
+  - "C:\\Program Files\\Microsoft Office"
+  - "C:\\Program Files (x86)\\Microsoft Office"

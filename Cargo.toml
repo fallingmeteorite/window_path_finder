@@ -1,0 +1,20 @@
+[package]
+name = "window_path_finder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winapi = { version = "0.3", features = [
+    "handleapi",
+    "winuser",
+    "processthreadsapi",
+    "winbase",
+    "tlhelp32",
+    "winnt",
+    "minwindef",
+    "windef",
+    "winver",
+    "securitybaseapi",
+] }
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
